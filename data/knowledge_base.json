@@ -1,0 +1,123 @@
+{
+  "rules": [
+    {
+      "id": 1,
+      "jenis": "Mobil",
+      "gejala": [
+        "Mesin sulit dihidupkan",
+        "Lampu indikator aki menyala"
+      ],
+      "diagnosa": "Aki Lemah atau Rusak",
+      "solusi": "Periksa tegangan aki menggunakan voltmeter. Jika di bawah 12V, charge atau ganti aki. Periksa juga terminal aki dari korosi.",
+      "tingkat_keparahan": "Sedang"
+    },
+    {
+      "id": 2,
+      "jenis": "Mobil",
+      "gejala": [
+        "Mesin overheat",
+        "Asap putih dari kap mesin"
+      ],
+      "diagnosa": "Masalah Sistem Pendingin",
+      "solusi": "Periksa level coolant di radiator. Cek kebocoran selang radiator. Pastikan thermostat dan kipas radiator berfungsi normal.",
+      "tingkat_keparahan": "Tinggi"
+    },
+    {
+      "id": 3,
+      "jenis": "Mobil",
+      "gejala": [
+        "Rem berbunyi mencicit",
+        "Pedal rem terasa keras"
+      ],
+      "diagnosa": "Kampas Rem Menipis",
+      "solusi": "Segera ganti kampas rem. Periksa ketebalan kampas (minimal 3mm). Cek juga kondisi cakram rem dari keausan.",
+      "tingkat_keparahan": "Tinggi"
+    },
+    {
+      "id": 4,
+      "jenis": "Umum",
+      "gejala": [
+        "Getaran pada setir/stang saat kecepatan tinggi",
+        "Ban tidak rata aus"
+      ],
+      "diagnosa": "Ketidakseimbangan Roda atau Ban",
+      "solusi": "Lakukan balancing dan spooring (untuk mobil). Periksa tekanan angin semua ban. Cek apakah ada benjolan pada ban.",
+      "tingkat_keparahan": "Sedang"
+    },
+    {
+      "id": 5,
+      "jenis": "Umum",
+      "gejala": [
+        "Asap hitam dari knalpot",
+        "Konsumsi BBM boros"
+      ],
+      "diagnosa": "Pembakaran Tidak Sempurna",
+      "solusi": "Ganti filter udara yang kotor. Bersihkan atau ganti busi. Periksa sistem injeksi atau karburator. Lakukan tune-up.",
+      "tingkat_keparahan": "Sedang"
+    },
+    {
+      "id": 6,
+      "jenis": "Umum",
+      "gejala": [
+        "Oli mesin berkurang drastis",
+        "Asap biru dari knalpot"
+      ],
+      "diagnosa": "Kebocoran Oli atau Ring Piston Aus",
+      "solusi": "Periksa kebocoran oli di segel mesin. Cek kondisi ring piston (mungkin perlu turun mesin). Segera tambahkan oli.",
+      "tingkat_keparahan": "Tinggi"
+    },
+    {
+      "id": 11,
+      "jenis": "Motor",
+      "gejala": [
+        "Rantai berisik",
+        "Rantai sering kendur"
+      ],
+      "diagnosa": "Rantai Kurang Pelumas atau Aus",
+      "solusi": "Bersihkan rantai dan beri pelumas khusus rantai. Jika sudah terlalu kendur dan tidak bisa disetel, ganti satu set gir dan rantai.",
+      "tingkat_keparahan": "Sedang"
+    },
+    {
+      "id": 12,
+      "jenis": "Motor",
+      "gejala": [
+        "Suara mencicit dari CVT (Matic)",
+        "Motor terasa bergetar saat tarikan awal"
+      ],
+      "diagnosa": "V-Belt atau Roller CVT Kotor/Aus",
+      "solusi": "Buka blok CVT, bersihkan debu dari kampas ganda. Cek kondisi V-belt, jika retak segera ganti. Beri gemuk (grease) pada bagian yang membutuhkan.",
+      "tingkat_keparahan": "Sedang"
+    },
+    {
+      "id": 13,
+      "jenis": "Motor",
+      "gejala": [
+        "Mesin sering mati saat gas dilepas",
+        "Stasioner/langsam tidak stabil"
+      ],
+      "diagnosa": "Masalah Idle atau Throttle Body",
+      "solusi": "Bersihkan Throttle Body (injeksi) atau Karburator. Setel ulang sekrup udara/langsam. Periksa asupan udara (filter).",
+      "tingkat_keparahan": "Sedang"
+    }
+  ],
+  "daftar_gejala": [
+    "Mesin sulit dihidupkan",
+    "Lampu indikator aki menyala",
+    "Mesin overheat",
+    "Asap putih dari kap mesin",
+    "Rem berbunyi mencicit",
+    "Pedal rem terasa keras",
+    "Getaran pada setir/stang saat kecepatan tinggi",
+    "Ban tidak rata aus",
+    "Asap hitam dari knalpot",
+    "Konsumsi BBM boros",
+    "Oli mesin berkurang drastis",
+    "Asap biru dari knalpot",
+    "Rantai berisik",
+    "Rantai sering kendur",
+    "Suara mencicit dari CVT (Matic)",
+    "Motor terasa bergetar saat tarikan awal",
+    "Mesin sering mati saat gas dilepas",
+    "Stasioner/langsam tidak stabil"
+  ]
+}

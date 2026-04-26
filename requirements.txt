@@ -1,0 +1,17 @@
+# Requirements untuk Smart Vehicle Maintenance Assistant
+
+# Framework utama
+streamlit>=1.28.0
+
+# Fuzzy logic library
+scikit-fuzzy>=0.4.2
+
+# Data manipulation dan numerical computing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualisasi
+matplotlib>=3.7.0
+
+# Utilities
+scipy>=1.10.0
